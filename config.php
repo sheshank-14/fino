@@ -5,10 +5,10 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Database configuration
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
+define('DB_HOST', ''193.203.184.233');
+define('DB_USER', ''u217687379_fino');
 define('DB_PASS', ''); // leave empty for XAMPP default
-define('DB_NAME', 'finocrete');
+define('DB_NAME', 'u217687379_fino');
 
 // Error reporting for debugging (remove in production)
 error_reporting(E_ALL);
